@@ -1,6 +1,6 @@
 [https://poi.apache.org/download.html](https://poi.apache.org/download.html)からpoi-bin-3.17-20170915.zipを選択して適当なサーバーからHTTPでDL
 
-解凍してホームとかに「Java-bin\」とか適当なディレクトリを作って置いておく
+解凍してホームとかに「Java-lib\」とか適当なディレクトリを作って置いておく
 
 eclipseから「ZemiA2018」を右クリック→一番下の「プロパティ」→「Javaのビルド・パス」から「ライブラリ」タブ
 
