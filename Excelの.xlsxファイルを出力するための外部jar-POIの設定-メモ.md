@@ -1,3 +1,7 @@
+`**# 2018/7/19追記 GradleにPOIを追記したのでわざわざこんなことしなくても使えると思います。**`
+
+
+
 [https://poi.apache.org/download.html](https://poi.apache.org/download.html)からpoi-bin-3.17-20170915.zipを選択して適当なサーバーからHTTPでDL
 
 解凍してホームとかに「Java-lib\」とか適当なディレクトリを作って置いておく
